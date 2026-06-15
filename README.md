@@ -23,6 +23,9 @@ A modern e-commerce web application that allows users to browse products, search
 ## 🌐 Live Demo
 
 https://thanusha-r.github.io/shopeasy-ecommerce/
+## 📸 Screenshot
+
+![Portfolio Screenshot](shopeasy-home.png)
 
 ## ▶️ How to Run
 
